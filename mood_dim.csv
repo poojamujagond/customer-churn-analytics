@@ -1,0 +1,8 @@
+mood,mood_sort,mood_color
+Angry,1,#C0392B
+Frustrated,2,#E67E22
+Disappointed,3,#F1C40F
+Neutral,4,#95A5A6
+Hopeful,5,#27AE60
+Positive,6,#2E86C1
+Not classified,7,#D5D8DC
